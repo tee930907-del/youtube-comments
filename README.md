@@ -3,9 +3,10 @@
 유튜브 영상을 검색어로 찾거나 주소로 받아 댓글을 전부 수집해 엑셀로 저장하고, 수집한 댓글을 분류·요약하는 Claude 스킬입니다.
 
 ## 설치
-1. 이 저장소를 Claude Code의 스킬 폴더에 `youtube-comments`라는 이름으로 받습니다.
-   - 윈도우: `git clone https://github.com/tee930907-del/youtube-comments "%USERPROFILE%\.claude\skills\youtube-comments"`
-   - 맥·리눅스: `git clone https://github.com/tee930907-del/youtube-comments ~/.claude/skills/youtube-comments`
+1. Claude Code의 스킬 폴더로 이동한 뒤 이 저장소를 받습니다. 받으면 `youtube-comments` 폴더가 생깁니다(`skills` 폴더가 없으면 먼저 만드세요).
+   - 윈도우 PowerShell: `cd $env:USERPROFILE\.claude\skills` → `git clone https://github.com/tee930907-del/youtube-comments`
+   - 맥·리눅스: `cd ~/.claude/skills` → `git clone https://github.com/tee930907-del/youtube-comments`
+   - git이 낯설면 Claude Code에게 "이 저장소를 내 스킬 폴더에 설치해줘"라고 주소와 함께 시켜도 됩니다.
 2. 파이썬 도구: `pip install yt-dlp pandas openpyxl`
 3. Claude Code를 다시 열고 "이 영상 댓글 수집해줘 <주소>"처럼 말하면 됩니다.
 
